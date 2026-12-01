@@ -480,6 +480,17 @@ const P = [
   context:"Une commande réelle : l'association a présenté sa demande à notre promotion de 1re année, et chaque binôme a proposé son identité.",
   role:["Versions réduites du logo en 32 × 32 px et 16 × 16 px, lisibles en tout petit","Carte d'adhérent recto et verso : colonnes du musée au recto, nom, prénom, validité et coordonnées de l'association au verso"]},
 
+ {id:'jo2024', cat:'graphisme', title:'JO Paris 2024', sub:'Carrousel Instagram de data visualisation',
+  card:"Cinq slides pour raconter en chiffres le record de médailles de la France aux Jeux de Paris.",
+  thumb:I+'jo-1.webp', year:'2026', frame:'BUT 2', team:'Projet individuel', tools:[],
+  tagline:"Un carrousel Instagram de cinq images qui raconte, en data visualisation, le bilan historique de la France aux Jeux olympiques de Paris 2024.",
+  media:[
+    {grid:'three', items:[{img:I+'jo-1.webp',cap:'Slide 1 · 64 médailles'},{img:I+'jo-2.webp',cap:'Slide 2 · Tokyo 2021 en comparaison'},{img:I+'jo-3.webp',cap:'Slide 3 · Médailles par édition, de 2012 à 2024'}]},
+    {grid:'two', items:[{img:I+'jo-4.webp',cap:"Slide 4 · 16 titres, record d'Atlanta 1996 battu"},{img:I+'jo-5.webp',cap:'Slide 5 · Bilan : 5e nation mondiale'}]}
+  ],
+  context:"Projet du module de visualisation de données, images et réseaux sociaux : réaliser seul un carrousel Instagram d'au moins quatre images, avec une data visualisation sur des données sportives. J'ai choisi les Jeux de Paris 2024.",
+  role:["Format Instagram portrait (1080 × 1350 px), pensé pour être lu slide après slide","Accroche avec un chiffre clé : 64 médailles","Comparaison avec Tokyo 2021 pour montrer la progression","Histogramme empilé (or et argent + bronze) des quatre dernières éditions","Pictogrammes « un rond = une médaille d'or » pour comparer 16 titres à Paris et 15 à Atlanta","Slide de bilan et ouverture vers Los Angeles 2028"]},
+
  {id:'fortnite', cat:'web', title:'Fortnite OG', sub:'Site dynamique sur la saison 8 de Fortnite',
   card:"Un site en PHP et MySQL avec espace admin, compte à rebours et mini-jeu en JavaScript.",
   thumb:I+'ftn.webp', year:'2026', frame:'BUT 1 · SAÉ 203', team:'Projet individuel', tools:['HTML','CSS','JavaScript','PHP','MySQL'],
@@ -520,7 +531,7 @@ function card(p){
 document.getElementById('featured').innerHTML = FEATURED.map(id => card(P.find(p=>p.id===id))).join('');
 const uni = [
   {c:'audiovisuel', t:'Audiovisuel', d:'Publicité, film de sensibilisation, tutoriel : cadrage, son et montage.', img:I+'aigles-poster.jpg'},
-  {c:'graphisme', t:'Graphisme & print', d:'Logos, chartes graphiques, affiches et mise en page de journal.', img:I+'affiche.webp'},
+  {c:'graphisme', t:'Graphisme & print', d:'Logos, chartes graphiques, affiches, mise en page de journal et data visualisation.', img:I+'affiche.webp'},
   {c:'web', t:'Web', d:'Sites en HTML, CSS, JavaScript et PHP, du wireframe à la base de données.', img:I+'ftn.webp'}
 ];
 document.getElementById('univers').innerHTML = uni.map(u => `<a class="card rv" href="#projets-${u.c}">
